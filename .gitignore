@@ -1,0 +1,9 @@
+# Ignore everything, then allow only the project files
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/CO2_Emissions.ipynb
+!/CO2_Emissions.csv
+!/Dataset_Description.pdf
+!/images/
